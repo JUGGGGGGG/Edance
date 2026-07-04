@@ -1,9 +1,9 @@
 {
-  "name": "pebble",
+  "name": "rug-pull-tycoon",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "PEBBLE — a darkly comedic rock-dealing empire sim",
+  "description": "RUG PULL TYCOON — a satirical idle game about spotting crypto scams",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

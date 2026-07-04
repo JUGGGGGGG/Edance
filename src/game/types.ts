@@ -1,71 +1,73 @@
 // ---------------------------------------------------------------------------
-// PEBBLE — core type definitions
+// RUG PULL TYCOON — core type definitions
 //
-// Phase 1 ships a single rock tier (Common Gravel), but the data model is kept
-// deliberately extensible (Record<RockTier, number>, tiered customer
-// preferences) so later phases can layer in processing and higher tiers
-// without reshaping saved games.
+// One coin is live at a time (a "run"). Treasury, owned upgrades, and codex
+// progress persist across runs; the run itself is also saved so a reload
+// resumes mid-pump.
 // ---------------------------------------------------------------------------
 
-export type RockTier = 'gravel'
+export type RunStatus =
+  | 'live' // pumping — shill, buy upgrades, decide when to pull
+  | 'rugged' // you drained the pool and vanished
+  | 'exposed' // suspicion hit 100 first — the community called it
 
-export type CustomerStatus =
-  | 'idle' // craving too low — not in the market
-  | 'interested' // craving past the buying threshold — will deal
-  | 'desperate' // craving maxed — pays top dollar but patience is draining
-  | 'gone' // walked off unserved — on a cooldown before returning
+export type ChatTier = 'calm' | 'nervous' | 'panicking'
 
-/** Static personality of a client — defined in code, never mutated at runtime. */
-export interface CustomerDef {
-  id: string
-  name: string
-  avatar: string
-  /** Deadpan one-line description shown under the name. */
-  bio: string
-  /** Preferred product. Phase 1: everyone wants gravel. */
-  preferred: RockTier
-  /** Craving gained per second. Heavier users crave faster. */
-  cravingRate: number
-  /** Patience lost per second while desperate. Twitchy clients bleed fast. */
-  patienceRate: number
-  /** Base price paid at the buying threshold; scales up with craving. */
-  budget: number
-  /** Seconds a client stays away after walking off unserved. */
-  cooldown: number
-  /** Where craving starts on a fresh game, so windows stagger. */
-  startCraving: number
+/** Mutable state of the currently live (or just-ended) coin. */
+export interface CoinRun {
+  /** Index into COINS for name/ticker/tagline. */
+  coinIndex: number
+  marketCap: number
+  holders: number
+  hype: number // 0..100 — drives growth, decays without shilling
+  suspicion: number // 0..100 — at 100 the coin gets exposed
+  peakMarketCap: number
+  /** Upgrade indices bought during this run — recapped as red flags. */
+  upgradesBought: number[]
+  status: RunStatus
 }
 
-/** Mutable, per-customer runtime state — this is what gets saved. */
-export interface CustomerRuntime {
-  id: string
-  craving: number // 0..100
-  patience: number // 0..100 (only drains while desperate)
-  cooldown: number // seconds left until they return when status === 'gone'
-  status: CustomerStatus
+export interface ChatMsg {
+  id: number
+  user: string
+  text: string
+  tier: ChatTier
+}
+
+export interface FeedItem {
+  id: number
+  text: string
+}
+
+/** End-of-run summary shown in the recap modal. */
+export interface Recap {
+  kind: 'rugged' | 'exposed'
+  coinIndex: number
+  payout: number
+  peakMarketCap: number
+  holders: number
+  /** Upgrade indices deployed this run — each one is a real-world red flag. */
+  redFlags: number[]
+  /** Codex entry unlocked by this run, or null once all 15 are unlocked. */
+  codexIndex: number | null
+}
+
+export interface ShillResult {
+  gain: number
+  viral: boolean
 }
 
 export interface SaveData {
   version: number
-  money: number
-  inventory: Record<RockTier, number>
-  customers: CustomerRuntime[]
-  totalPicked: number
-  totalSales: number
-  totalRevenue: number
-  walkedOff: number
-  startedAt: number
+  treasury: number
+  totalExtracted: number
+  rugCount: number
+  exposedCount: number
+  upgradesOwned: number[]
+  codexUnlocked: number
+  coinOrder: number[]
+  coinPointer: number
+  run: CoinRun
+  lastRecap: Recap | null
   savedAt: number
-}
-
-export interface PickResult {
-  gain: number
-  lucky: boolean
-}
-
-export interface SellResult {
-  ok: boolean
-  price?: number
-  reason?: 'no-stock' | 'not-buying' | 'unknown'
-  customerName?: string
 }

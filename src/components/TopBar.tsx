@@ -3,60 +3,64 @@ import { useGame, rankProgress } from '../game/store'
 import { money } from './format'
 
 export function TopBar() {
-  const moneyVal = useGame((s) => s.money)
-  const gravel = useGame((s) => s.inventory.gravel)
-  const totalRevenue = useGame((s) => s.totalRevenue)
+  const treasury = useGame((s) => s.treasury)
+  const rugCount = useGame((s) => s.rugCount)
+  const totalExtracted = useGame((s) => s.totalExtracted)
   const hardReset = useGame((s) => s.hardReset)
 
-  const { current, next, progress } = rankProgress(totalRevenue)
+  const { current, next, progress } = rankProgress(totalExtracted)
 
-  // Pop the money counter whenever it climbs.
+  // Pop the treasury counter whenever it climbs.
   const [pop, setPop] = useState(false)
-  const prev = useRef(moneyVal)
+  const prev = useRef(treasury)
   useEffect(() => {
-    if (moneyVal > prev.current) {
+    if (treasury > prev.current) {
       setPop(true)
       const t = setTimeout(() => setPop(false), 220)
-      prev.current = moneyVal
+      prev.current = treasury
       return () => clearTimeout(t)
     }
-    prev.current = moneyVal
-  }, [moneyVal])
+    prev.current = treasury
+  }, [treasury])
 
   return (
     <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-slate-800 bg-slate-900/80 px-4 py-2.5 backdrop-blur">
       <div className="flex items-center gap-2">
-        <span className="text-2xl">🪨</span>
+        <span className="text-2xl">🪤</span>
         <div className="leading-none">
-          <h1 className="text-lg font-black tracking-[0.3em] text-stone-200">PEBBLE</h1>
+          <h1 className="text-lg font-black tracking-[0.3em] text-stone-200">
+            RUG PULL TYCOON
+          </h1>
           <p className="text-[10px] uppercase tracking-widest text-slate-500">
-            est. riverbank
+            est. 2 minutes ago · registered offshore
           </p>
         </div>
       </div>
 
       <div className="flex items-center gap-1.5">
-        <span className="text-[10px] uppercase tracking-widest text-slate-500">Cash</span>
+        <span className="text-[10px] uppercase tracking-widest text-slate-500">Treasury</span>
         <span
           className={`font-mono text-xl font-bold text-amber-400 ${pop ? 'animate-pop' : ''}`}
         >
-          {money(moneyVal)}
+          {money(treasury)}
         </span>
       </div>
 
       <div className="flex items-center gap-1.5">
-        <span className="text-[10px] uppercase tracking-widest text-slate-500">Stock</span>
-        <span className="font-mono text-xl font-bold text-slate-200">{gravel}</span>
-        <span className="text-xs text-slate-500">gravel</span>
+        <span className="text-[10px] uppercase tracking-widest text-slate-500">Rugs</span>
+        <span className="font-mono text-xl font-bold text-slate-200">{rugCount}</span>
+        <span className="text-xs text-slate-500">pulled</span>
       </div>
 
-      {/* Rank + goal — keeps the loop legible. */}
+      {/* Career rank — keeps the loop legible. */}
       <div className="ml-auto min-w-[220px] flex-1 sm:max-w-xs">
         <div className="mb-1 flex items-baseline justify-between">
-          <span className="text-sm font-semibold text-stone-300">{current.name}</span>
+          <span className="text-sm font-semibold text-stone-300" title={current.blurb}>
+            {current.name}
+          </span>
           {next ? (
             <span className="font-mono text-[11px] text-slate-500">
-              {money(totalRevenue)} / {money(next.goal)}
+              {money(totalExtracted)} / {money(next.goal)}
             </span>
           ) : (
             <span className="font-mono text-[11px] text-emerald-400">MAX RANK</span>
@@ -64,7 +68,7 @@ export function TopBar() {
         </div>
         <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-stone-400 to-amber-400 transition-all duration-300"
+            className="h-full rounded-full bg-gradient-to-r from-red-500 to-amber-400 transition-all duration-300"
             style={{ width: `${Math.round(progress * 100)}%` }}
           />
         </div>
@@ -72,7 +76,7 @@ export function TopBar() {
 
       <button
         onClick={() => {
-          if (confirm('Burn it all down and start over? This wipes your save.')) {
+          if (confirm('Delete the evidence and start over? This wipes your save.')) {
             hardReset()
           }
         }}
