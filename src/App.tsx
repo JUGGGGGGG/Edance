@@ -2,8 +2,9 @@ import { useGameLoop, usePersistence } from './game/hooks'
 import { TopBar } from './components/TopBar'
 import { NewsTicker } from './components/NewsTicker'
 import { Tutorial } from './components/Tutorial'
-import { Riverbank } from './components/Riverbank'
-import { CustomerPanel } from './components/CustomerPanel'
+import { CoinPanel } from './components/CoinPanel'
+import { SidePanel } from './components/SidePanel'
+import { RugRecap } from './components/RugRecap'
 
 export default function App() {
   usePersistence()
@@ -16,12 +17,15 @@ export default function App() {
       <Tutorial />
 
       <main className="grid flex-1 grid-cols-1 gap-4 overflow-hidden p-4 lg:grid-cols-[1.1fr_1fr]">
-        <Riverbank />
-        <CustomerPanel />
+        <CoinPanel />
+        <SidePanel />
       </main>
 
+      <RugRecap />
+
       <footer className="border-t border-slate-800 bg-slate-900/60 px-4 py-1.5 text-center text-[10px] uppercase tracking-widest text-slate-600">
-        PEBBLE — Phase 1 · the rock trade waits for no one · progress auto-saved
+        Rug Pull Tycoon — 100% satire · every coin is fictional · the red flags are real ·
+        progress auto-saved
       </footer>
     </div>
   )
