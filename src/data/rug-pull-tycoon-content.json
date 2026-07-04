@@ -1,0 +1,475 @@
+{
+  "coins": [
+    {"name": "MoonMission Deluxe", "ticker": "$MOOND", "tagline": "The destination is the moon. The vehicle is vibes."},
+    {"name": "TrustMeBro Protocol", "ticker": "$BROMISE", "tagline": "Audited by my cousin. He has a laptop."},
+    {"name": "InfiniteGains", "ticker": "$GAINZ", "tagline": "Number go up. Questions go unanswered."},
+    {"name": "SafetyRug", "ticker": "$SAFERUG", "tagline": "We put 'safety' right in the name so you'd stop reading there."},
+    {"name": "QuantumSynergyAI", "ticker": "$QSAI", "tagline": "Three buzzwords in a trench coat."},
+    {"name": "Definitely Not A Scam", "ticker": "$LEGIT", "tagline": "Would a scam SAY it's not a scam? Don't look that up."},
+    {"name": "WenLambo", "ticker": "$WEN", "tagline": "Soon(tm). It's on the roadmap, in Comic Sans."},
+    {"name": "HODLemort", "ticker": "$VOLDY", "tagline": "The coin that must not be sold."},
+    {"name": "ExitLiquidity", "ticker": "$EXIT", "tagline": "You're not early. You're the exit."},
+    {"name": "CopiumClassic", "ticker": "$COPE", "tagline": "Inhale the dip, exhale your savings."},
+    {"name": "VaporWear", "ticker": "$VAPOR", "tagline": "Cutting-edge software that does not exist."},
+    {"name": "GrandmaBags", "ticker": "$NANA", "tagline": "Now accepting retirement funds and casserole recipes."},
+    {"name": "PumpNDumpling", "ticker": "$DUMPL", "tagline": "A delicious eight-second investment."},
+    {"name": "SchrodingerCoin", "ticker": "$CATBOX", "tagline": "Simultaneously mooning and rugged until you open the chart."},
+    {"name": "AuditPending", "ticker": "$SOON", "tagline": "The audit is coming. So is the heat death of the universe."},
+    {"name": "MagicBeanz", "ticker": "$BEANZ", "tagline": "We traded your cow for these. No refunds."},
+    {"name": "NumberGoUp", "ticker": "$NGU", "tagline": "Our entire whitepaper, in three words."},
+    {"name": "DiamondHandcuffs", "ticker": "$CUFFS", "tagline": "You can check out any time you like, but you can never sell."},
+    {"name": "SirRugsalot", "ticker": "$SIRRUG", "tagline": "A noble knight of the round exit scam."},
+    {"name": "GasFeeGobbler", "ticker": "$GOBBL", "tagline": "The transaction failed. Your fees didn't."},
+    {"name": "HypeTrain Express", "ticker": "$CHOO", "tagline": "All aboard! Brakes sold separately. Brakes not developed."},
+    {"name": "FreeMoneyGlitch", "ticker": "$GLITCH", "tagline": "It's free real estate, built on a sinkhole."},
+    {"name": "TulipMania 2.0", "ticker": "$TULIP", "tagline": "Because history never repeats itself, right? Right??"},
+    {"name": "AnonDev Deluxe", "ticker": "$WHOAMI", "tagline": "Founded by a cartoon frog with a burner email."},
+    {"name": "LiquidityMirage", "ticker": "$OASIS", "tagline": "The pool looks deep until you jump in."},
+    {"name": "GigaBrain Finance", "ticker": "$GIGA", "tagline": "So smart it outsmarted its own tokenomics."},
+    {"name": "YoloYacht Club", "ticker": "$YOLOY", "tagline": "Membership includes a yacht. The yacht is a JPEG. The JPEG is gone."},
+    {"name": "BuzzwordSalad", "ticker": "$SYNERGY", "tagline": "Decentralized. Disruptive. Delicious. Doomed."},
+    {"name": "ClownCoin Cartel", "ticker": "$HONK", "tagline": "The car is tiny, yet somehow it fits everyone's money."},
+    {"name": "FOMO Fuel", "ticker": "$FOMO", "tagline": "Premium-grade anxiety, 93 octane."},
+    {"name": "RocketRug", "ticker": "$VROOM", "tagline": "Zero to gone in 3.5 seconds."},
+    {"name": "MoonBoiz Syndicate", "ticker": "$MBOIZ", "tagline": "A brotherhood forged in leverage and regret."},
+    {"name": "HopiumInhaler", "ticker": "$HUFF", "tagline": "Doctor recommended. The doctor is also anonymous."},
+    {"name": "PyramidPointe", "ticker": "$GIZA", "tagline": "A luxury scheme community. Bring five friends each."},
+    {"name": "CtrlAltDefi", "ticker": "$REBOOT", "tagline": "Have you tried turning your portfolio off and on again?"},
+    {"name": "WhaleBait", "ticker": "$KRILL", "tagline": "You are the krill. You were always the krill."},
+    {"name": "BagHolder Prime", "ticker": "$BAGS", "tagline": "Free two-day shipping on regret."},
+    {"name": "AstroTurf", "ticker": "$TURF", "tagline": "100% organic community, grown in a bot farm."},
+    {"name": "InfluencerJuice", "ticker": "$JUICE", "tagline": "Cold-pressed by influencers who forgot the #ad."},
+    {"name": "UnruggablePro", "ticker": "$UNRUG", "tagline": "The word 'unruggable' is legally binding, probably."},
+    {"name": "ZeroUtility", "ticker": "$ZILCH", "tagline": "Finally, a token that's honest about the use case."},
+    {"name": "PonziPalace", "ticker": "$PLAZA", "tagline": "Every floor is the ground floor if you never look up."},
+    {"name": "PuppySnake", "ticker": "$HISS", "tagline": "Man's best friend, legally classified as a snake."},
+    {"name": "WagmiWaffle", "ticker": "$WAFFL", "tagline": "Syrup-backed stablecoin. The syrup is projected."},
+    {"name": "Emotional Support Coin", "ticker": "$HUGZ", "tagline": "It can't go to zero if it was never about money, man."},
+    {"name": "ToTheMoonicipality", "ticker": "$MUNI", "tagline": "A whole city on the moon. Zoning permit pending forever."},
+    {"name": "DevDidSomething", "ticker": "$DEVDID", "tagline": "We don't know what. Neither does he."},
+    {"name": "Presale Paradise", "ticker": "$PRSALE", "tagline": "Everything must go. Especially your money."},
+    {"name": "GhostChain", "ticker": "$BOO", "tagline": "The devs vanished before the token did. Efficiency."},
+    {"name": "InfiniteAPY", "ticker": "$APYYY", "tagline": "1,000,000% APY. The A stands for 'about to vanish.'"},
+    {"name": "MetaMetaverse", "ticker": "$META2", "tagline": "A virtual world inside a virtual world with real missing funds."},
+    {"name": "CertifiedGem", "ticker": "$GEM", "tagline": "Certified by a Telegram channel with 40,000 bots."},
+    {"name": "SoftRug Technologies", "ticker": "$SOFTRG", "tagline": "We don't pull rugs. We slide them out gently, over months."},
+    {"name": "NapkinPaper", "ticker": "$NAPKIN", "tagline": "Our whitepaper is a napkin from a steakhouse. Allegedly."},
+    {"name": "OrbitalOstrich", "ticker": "$OSTRCH", "tagline": "A flightless bird headed to space. What could go wrong?"},
+    {"name": "TrustFall Finance", "ticker": "$FALL", "tagline": "Close your eyes and lean back. We will definitely catch you."},
+    {"name": "Guaranteed10000x", "ticker": "$GTEED", "tagline": "The only guarantee is the disclaimer denying all guarantees."},
+    {"name": "CommunityDrivenCoin", "ticker": "$CDRVN", "tagline": "Driven by community. Steered by one wallet holding 97%."},
+    {"name": "DeflationaryDonut", "ticker": "$DONUT", "tagline": "Every transaction burns tokens. Also your savings."},
+    {"name": "NextGen Nothing", "ticker": "$NXTNG", "tagline": "Web5 technology on a Web0 budget."}
+  ],
+  "shill_tweets": [
+    "just put my emergency fund into $MOOND. emergencies are FUD anyway 🚀",
+    "$BROMISE dev spoke in voice chat for 11 whole seconds. most transparent team in crypto 🙌",
+    "my financial advisor said no, so i blocked him. $GAINZ 100x confirmed 💎",
+    "not financial advice but selling $WEN before friday is a war crime",
+    "imagine not buying $CATBOX at these prices. couldn't be me. it's partially me. i'm all in.",
+    "chart is down but the vibes are UP. $COPE holders understand 📈",
+    "$EXIT just partnered with a major company (source: a dream i had) 🚀🚀",
+    "1000x or food stamps. there is no in-between. $YOLOY 🎰",
+    "the dev doxxed his dog. that's basically KYC. $WHOAMI 🐕🚀",
+    "if $TULIP hits $1 i will do a backflip off my landlord's roof. this is a promise and a threat",
+    "whales are accumulating $KRILL. source: i saw one green candle and felt something shift",
+    "my wife's boyfriend just aped into $BAGS. even HE gets it. wagmi",
+    "$SOON audit drops tomorrow(tm). the eternal tomorrow. bullish either way",
+    "told my barber about $GIGA and he stopped mid-fade. that's how early we are 💈",
+    "$HONK is the only project with a working product. the product is honking.",
+    "sold my couch for $GLITCH. standing is a bullish posture anyway",
+    "tokenomics are simple ser: you buy, nobody sells, we all win. the math is airtight $NGU",
+    "3 wallets hold 96% of $CDRVN and honestly? efficient. streamlined. bullish",
+    "just mortgaged my minecraft house for more $BEANZ 🫘",
+    "$VROOM to the moon and i bought a window seat, a middle seat, and 4,000 aisle seats",
+    "deleted my dating apps. $FOMO is my valentine now. we're very happy",
+    "the roadmap has a lambo on it. an actual clipart lambo. do your own research, it's right there $SIRRUG",
+    "day 47 of asking the $SOON devs for the audit. they hearted my message. LFG",
+    "$HISS isn't a dog coin OR a snake coin. it's both. that's called diversification, look it up",
+    "i don't always buy tops, but when i do, it's $CHOO. all aboard 🚂",
+    "my accountant said 'please stop calling me' which in accountant-speak means bullish $GAINZ",
+    "$BOO devs are so committed to decentralization they removed themselves entirely",
+    "my kid's college fund is now a $NANA position. she can learn from the streets like i did",
+    "bought the dip on $DUMPL. then the dip dipped. buying that too. i am unstoppable",
+    "$OASIS liquidity is deeper than my last relationship (three days)",
+    "petition to make $HUGZ legal tender at my therapist's office",
+    "the $GIZA community grew 400% today!! anyway who are all these accounts with numbers for names",
+    "can't stop, won't stop, shouldn't have started $REBOOT 🚀",
+    "$WAFFL breakfast integration coming Q4. the utility is BREAKFAST, people",
+    "some of you have never averaged down nine times and it shows $CUFFS",
+    "$ZILCH has zero utility BY DESIGN. it's honest. it's art. it's going to $10",
+    "shoutout to the $MBOIZ brotherhood. we lose money together, as family",
+    "$APYYY pays 1,000,000% APY. in what? great question. next question 🚀",
+    "big if true: $META2 is building a metaverse INSIDE the metaverse. infinite land sales",
+    "i've watched 40 minutes of chart videos. this $NGU pattern is called 'the bullish everything'",
+    "$TURF community is 100% organic. every reply says the same thing at the same second. organic.",
+    "the $PLAZA elevator only goes up, mostly because they never built the down button",
+    "new $GEM certification just dropped: 40,000 telegram members can't be wrong (39,800 are bots but STILL)",
+    "$SOFTRG devs sold 'a little' today. it's fine. teams need lunch money. 30% of supply of lunch money",
+    "anon dev = focused dev. no ego, no distractions, no forwarding address $WHOAMI",
+    "bro the $NAPKIN whitepaper is literally a napkin. that's confidence. that's minimalism. i'm in",
+    "selling my $OSTRCH? in THIS economy? the one it created? never",
+    "wen $MUNI moon city? the zoning committee meets soon(tm) 🌕",
+    "$FALL is the trust exercise of finance. i've fallen 80% and i trust the catch is coming",
+    "me: financially ruined. also me: $GTEED guarantees 10000x. we move",
+    "my mom asked what i do for a living. i said 'i'm early.' $FOMO",
+    "the $DONUT burn mechanism destroyed 40% of supply and 90% of my portfolio. deflation baby!!",
+    "just saw the $NXTNG demo. it's a login page. A WORKING LOGIN PAGE. undervalued",
+    "real ones remember when $VOLDY was down 90%. it's down 94% now but REAL ONES REMEMBER",
+    "wife found the ledger. anyway $BAGS is holding support nicely",
+    "$JUICE ambassadors don't say #ad because our love is REAL and definitely not $2,000 per post",
+    "this dip is a gift. the last dip was a gift. i live in a house of gifts and cannot leave $COPE",
+    "THE DEV POSTED A GYM SELFIE. HE'S HEALTHY. THE PROJECT IS HEALTHY. $DEVDID 🚀",
+    "$PRSALE whitelist spots going FAST. limited to 50,000 close personal friends",
+    "calling it now: $CHOO is the next $VROOM which was the next $MOOND which was... hold on",
+    "i don't need a financial advisor. i have a group chat named '🚀🚀🚀💎' $GAINZ",
+    "rugproof, auditproof, futureproof. proof of what? don't worry about it $UNRUG",
+    "bearish? in front of MY screenshot of a leaked partnership?? $META2",
+    "bought high, holding low, spirit unbreakable, portfolio very breakable $YOLOY",
+    "day 1 of $GLITCH university: lesson one, never sell. there is no lesson two",
+    "the $BOO chart is doing the thing!!! (the thing is going down but it's doing it with ENERGY)",
+    "every timeline needs a guy who won't shut up about $HONK. i am that guy. you're welcome",
+    "$BEANZ just hit a new ATH (all-time hopium). we ride at dawn",
+    "no roadmap update in 3 months = the roadmap is COMPLETE. finished product energy $ZILCH",
+    "some call it a cult. we call it a 'high-conviction community' $MBOIZ 🕯️",
+    "my exit strategy? exiting is FUD. next question $EXIT",
+    "regulators can't find the $WHOAMI dev and honestly neither can we and honestly?? bullish on privacy",
+    "$CATBOX just flipped a coin i've never heard of in a metric i don't understand. LFG!!!",
+    "grandpa survived '29. i will survive $TULIP. resilience is genetic",
+    "if you're reading this you're still early. i've been 'still early' for 2 years $SOON",
+    "$KRILL just got listed on an exchange!! (it's a spreadsheet a guy named kevin runs) LFG",
+    "the fundamentals haven't changed!! (there were never any fundamentals) (that's why they can't change) $NGU",
+    "locked my $CUFFS for 10 years for 2% extra APY. see you in 2036, financially or spiritually",
+    "i did my own research. the research was a youtube thumbnail with three rocket emojis $VROOM",
+    "gm to everyone who held $DONUT through the crash. gn to everyone who sold. gm gn we are all in the dark"
+  ],
+  "holder_chat": {
+    "calm": [
+      "wen moon ser 🌕",
+      "gm gm gm to everyone except paper hands",
+      "just bought more. third 'last time buying' this week, feeling great",
+      "dev liked my meme today. we are so back",
+      "this is the one guys. i can feel it in my elbows",
+      "down 40% but zoom out. keep zooming. further. see? beautiful",
+      "my horoscope said jupiter is in the money house. bullish",
+      "we're not a coin, we're a family 🥹",
+      "big announcement friday!! dev confirmed with a thumbs up emoji",
+      "what's a stop loss and why would i ever want to stop 💎",
+      "just set my 5th price alert. this one's for when we pass gold's market cap",
+      "i named my goldfish after the dev. loyalty",
+      "the community is the utility, and honestly? we're delightful",
+      "patience fam. rome wasn't rugged in a day. built. rome wasn't BUILT in a day",
+      "every day i don't sell i get spiritually stronger",
+      "new holders welcome!! rule 1: no negativity. rule 2: see rule 1",
+      "saving this message so i can say i was here before the 1000x 📌",
+      "chart's quiet today. accumulation phase. textbook. beautiful",
+      "bought my girlfriend fractional tokens for her birthday. she said 'what.' she gets it",
+      "the dev works 25 hours a day. he showed us a screenshot of a clock",
+      "can't wait for the exchange listing so my mom can finally buy some",
+      "hodling is my cardio",
+      "imagine selling before the metaverse casino drops. couldn't be me",
+      "price is fake, community is real, vibes are eternal",
+      "just introduced my whole bowling league to the project. so early it's basically legal insider trading",
+      "dip? i see a discount. crash? i see a fire sale. delisting? haven't thought about it",
+      "the roadmap says 'moon' in Q4 and i've never known a roadmap to lie",
+      "staked everything. locked for 5 years. this is what peace feels like",
+      "dev said 'trust the process' and honestly the process has my full trust",
+      "day 200 of holding: my hands have fully mineralized. diamonds. we're told it's diamonds"
+    ],
+    "nervous": [
+      "wen liquidity lock ser? asking for the fourth day in a row",
+      "why does the roadmap use three different fonts for Q3",
+      "dev hasn't posted in 14 hours. probably sleeping. it's noon in his timezone but sleeping",
+      "anyone else notice the audit link goes to a google doc",
+      "not FUDding but why is the team page all stock photos of the same guy",
+      "the 'partnership' was a screenshot of an email they sent themselves??",
+      "haha why did the mods delete my question about the dev wallet. haha. guys?",
+      "so the contract can pause selling. that's normal right. someone tell me that's normal",
+      "why did the 'big announcement' turn out to be a new logo",
+      "i asked for the team's linkedin and got muted for 24 hours. probably a glitch",
+      "the treasury wallet just 'rebalanced' 20% of supply to a new address. rebalanced to where ser",
+      "website ssl certificate expired. small thing. tiny thing. someone renew it please",
+      "ok why does the whitepaper have another project's name in paragraph 4",
+      "dev said audit next week. that was six weeks ago. what is time even",
+      "the telegram admin count went from 8 to 3 overnight. spring cleaning?",
+      "not to alarm anyone but the github hasn't been updated since the repo was created",
+      "why is the burn wallet... receiving from the marketing wallet... and sending to an exchange",
+      "the AMA got postponed a third time. dev has 'wifi issues.' for a month.",
+      "anyone have a link to the liquidity lock? asking calmly. very calmly.",
+      "the tokenomics pie chart says 40% 'ecosystem.' what's an ecosystem. WHO is ecosystem",
+      "new mod just joined and immediately started talking about 'phase 2.' what happened to phase 1",
+      "i said 'wen audit' as a joke and got a formal warning. it's fine. everything's fine",
+      "price dips every time the dev tweets 'bullish news soon.' correlation isn't causation. right?",
+      "the discord server icon changed and nobody said anything. why did nobody say anything",
+      "so we're 'partnering' with a company whose website was registered last tuesday",
+      "dev wallet sent 'test transactions' to an exchange. testing what exactly ser",
+      "i counted, and 6 of the 'community members' in voice chat had the same background noise",
+      "the roadmap item 'CEX listing' quietly changed to 'CEX outreach.' words mean things",
+      "does anyone actually know the dev's name? not the frog pfp. the name.",
+      "why does buying work instantly but my sell has been 'pending' for an hour. asking for me. i AM me"
+    ],
+    "panicking": [
+      "IS THIS A RUG",
+      "DEV WALLET MOVING. I REPEAT. DEV WALLET IS MOVING",
+      "WHY CAN'T I SELL. THE BUTTON WORKS FOR BUYING BUT NOT FOR SELLING",
+      "telegram just went read-only. THE TELEGRAM WENT READ ONLY",
+      "the website is a 404. the twitter is gone. the discord is gone. gm??",
+      "THE LIQUIDITY POOL IS EMPTY. WHERE IS THE POOL. WHO DRAINED THE POOL",
+      "chart looks like a cliff because IT IS ONE. WE'RE THE COYOTE",
+      "dev's last message was 'brb' EIGHT HOURS AGO",
+      "THE AUDIT GOOGLE DOC IS SET TO PRIVATE NOW",
+      "someone just sold 30% of supply in one transaction. ONE. TRANSACTION.",
+      "THE LOCK EXPIRED TODAY. THE LIQUIDITY LOCK EXPIRED TODAY AND NOBODY SAID ANYTHING",
+      "i'm down 97% and the mods are posting minion memes",
+      "THE DEV DELETED HIS ACCOUNT. THE FROG IS GONE. THE FROG IS GONE",
+      "a new wallet drained the treasury and the tx note says 'gm' I AM GOING TO LOSE IT",
+      "WHY IS THE CONTRACT 'RENOUNCED' TO A WALLET THAT IS STILL ACTIVELY TRADING",
+      "everyone stay calm. EVERYONE STAY CALM. WHY IS THE MARKETING WALLET AT AN EXCHANGE",
+      "the 'locked' tokens just moved. LOCKED MEANS LOCKED. THAT'S THE ENTIRE POINT OF THE WORD",
+      "price just did a 90 degree angle. DOWNWARD. CHARTS SHOULDN'T HAVE CORNERS",
+      "mods are banning anyone who types 'rug.' r*g. see, i have to censor it now",
+      "THE WEBSITE NOW REDIRECTS TO A DIFFERENT COIN. A WHOLE DIFFERENT COIN",
+      "my sell keeps failing with 'error: insufficient vibes.' THAT'S NOT A REAL ERROR MESSAGE",
+      "dev just posted 'it's been an incredible journey' NO. NO. JOURNEYS END. DO NOT END",
+      "40,000 member telegram and it's just me and one bot named Crypto_Queen_88 now",
+      "THE PINNED MESSAGE CHANGED FROM 'WAGMI' TO A SHRUG EMOJI",
+      "i just checked the block explorer and i wish i hadn't. I WISH I HADN'T",
+      "the new 'migration' requires sending tokens to the dev first. THAT'S NOT A MIGRATION THAT'S A DONATION",
+      "HE'S LIVE TWEETING FROM A BEACH. THE DEV IS AT A BEACH. WE FUNDED A BEACH",
+      "remain calm and DO NOT google 'honeypot contract' like i just did",
+      "the contract just got flagged by three scanners. THREE. that's all of the scanners",
+      "update: it was a rug. it was always a rug. i was the rug the whole time"
+    ]
+  },
+  "whitepaper_lines": [
+    "Our proprietary Proof-of-Vibes consensus mechanism validates transactions through pure, unfiltered community enthusiasm.",
+    "By leveraging quantum-adjacent blockchain synergies, we disrupt the very paradigm of paradigms being disrupted.",
+    "The token is simultaneously deflationary, inflationary, and revolutionary, depending on market conditions and mood.",
+    "Phase 3 of our roadmap introduces AI-powered decentralized machine yield hyperlearning, which is a thing.",
+    "Each transaction burns 2% of supply, donates 2% to charity, and vaporizes 96% into the ecosystem fund, which is a wallet.",
+    "Our team combines over 400 years of blockchain experience, which is impressive given blockchain is 17 years old.",
+    "The whitepaper you are reading is itself minted as an NFT, making these words a financial instrument.",
+    "We utilize a novel layer-zero-point-five solution that sits between the layers nobody asked about.",
+    "Governance is fully decentralized among all holders, with final veto power resting in one wallet for convenience.",
+    "Our tokenomics were stress-tested in a proprietary simulation (a group chat) under extreme conditions (someone said 'sell?').",
+    "The ecosystem flywheel accelerates as adoption compounds through synergistic network-effect dynamics, trust us.",
+    "Security is our number one priority, which is why the contract is a secret.",
+    "Staking rewards are generated through an innovative mechanism we are legally advised not to describe.",
+    "Our cross-chain interoperability bridge will connect every blockchain, sidechain, and keychain by Q4.",
+    "The project is community-driven, community-owned, and community-funded, with profits community-adjacent.",
+    "We have achieved true infinite scalability by not having any users.",
+    "Token velocity is optimized via hyperbolic emission curves calibrated to the founder's gut feeling.",
+    "Our dual-token model ensures that when one token fails, holders can watch a second token also fail.",
+    "The DAO will vote on all major decisions once we get around to building the DAO.",
+    "Real-world utility arrives in Phase 6, following Phases 4 and 5, which are also utility.",
+    "Our burn schedule follows a proprietary algorithm known internally as 'whenever it dips.'",
+    "Liquidity is locked in our hearts, which is the most secure chain of all.",
+    "This document constitutes neither financial advice, a promise, a plan, nor several of its own sentences.",
+    "The protocol harnesses zero-knowledge proofs, in the sense that no one on the team knows how they work.",
+    "Market volatility is mitigated by our diamond-hands incentive layer, a JPEG of two hands.",
+    "We are proud to announce our roadmap is fully modular, meaning items can be removed at any time.",
+    "Yield is sustainably sourced from new participants, a model with a rich historical tradition.",
+    "Our KYC process is rigorous: we know our customers are out there, and we thank them.",
+    "The metaverse integration will feature virtual land, virtual concerts, and virtual customer support.",
+    "Version 2.0 of the protocol will fix everything, pending the results of version 1.0 existing.",
+    "We pioneered Proof-of-Announcement, in which each announcement announces a future announcement.",
+    "Environmental sustainability is core to our mission; the project will stop consuming energy entirely by Q3.",
+    "All smart contracts are triple-audited by our team, our other team, and our team again wearing glasses.",
+    "Institutional adoption is imminent, as several institutions have failed to respond to our emails, which is engagement.",
+    "The token bridges TradFi and DeFi by being unavailable in both.",
+    "Fractional-reserve staking allows us to promise 40,000% APY using math best described as 'aspirational.'",
+    "Our anti-whale mechanism caps wallets at 1% of supply, except the nine founding wallets, for stability.",
+    "Holder rewards compound hourly, redeemable upon the heat death of the universe or exchange listing, whichever is later.",
+    "The rebrand from our previous project reflects growth, learning, and a court order.",
+    "In conclusion, wen lambo is not merely a question but a governance framework."
+  ],
+  "upgrades": [
+    {
+      "name": "Bot Army Starter Pack",
+      "flavor": "10,000 followers named Crypto_Queen_88 through Crypto_Queen_10087. They all love you and they all post at :00 sharp.",
+      "red_flag": "Sudden armies of identical, brand-new accounts hyping a token signal purchased engagement, not a real community. Check account ages and whether replies vary like actual humans."
+    },
+    {
+      "name": "Fake Audit Seal",
+      "flavor": "A gold 'AUDITED' badge you made in a paint app. Papyrus font. Devastating credibility.",
+      "red_flag": "A badge on a project's own website proves nothing. Real audits are published reports on the audit firm's site — go find the report, and check that the firm actually exists."
+    },
+    {
+      "name": "Influencer Shill Squad",
+      "flavor": "Twelve mid-tier influencers who'll call your coin 'the next big thing' for $2,000 and forget the #ad.",
+      "red_flag": "Undisclosed paid promotion is illegal in many jurisdictions and a classic pump setup. If an influencer profits when you buy, they are not doing research for you."
+    },
+    {
+      "name": "Wash Trading Desk",
+      "flavor": "Your own wallets buying from your own wallets. The volume chart looks like a heartbeat. It's yours.",
+      "red_flag": "Trading volume can be manufactured by one actor trading with themselves. Volume alone never proves demand — look at unique holders and whether price action matches the supposed interest."
+    },
+    {
+      "name": "Honeypot Mode",
+      "flavor": "The buy button works great. The sell button is decorative.",
+      "red_flag": "Honeypot contracts let you buy but block or absurdly tax selling. Before buying a small token, run it through a honeypot scanner and confirm regular wallets have actually sold successfully."
+    },
+    {
+      "name": "Fake Partnership Blast",
+      "flavor": "'In talks with major players.' The players are Monopoly pieces. Press release goes out at 9am.",
+      "red_flag": "Real partnerships are announced by both companies. If only the token project is talking about it, check the other company's official channels — or assume it's fiction."
+    },
+    {
+      "name": "Roadmap Generator 3000",
+      "flavor": "Q1: Launch. Q2: Marketing. Q3: 'Ecosystem.' Q4: Moon. Regenerates itself whenever anyone asks about Q1.",
+      "red_flag": "Vague roadmaps full of buzzwords and missing dates let teams claim progress forever. Judge projects on shipped, verifiable work, not future promises."
+    },
+    {
+      "name": "Doom Countdown Timer",
+      "flavor": "A big red timer on the website. When it hits zero, it resets. It has always reset. It will always reset.",
+      "red_flag": "Artificial urgency — countdowns, 'last chance' presales — exists to stop you from doing research. Anything that punishes you for sleeping on a decision is a red flag."
+    },
+    {
+      "name": "Telegram Mute Hammer",
+      "flavor": "One tap silences anyone who says 'audit,' 'liquidity,' or 'where.' The chat has never been more positive.",
+      "red_flag": "Communities that ban or delete hard questions are hiding something. Healthy projects answer scrutiny; scams rebrand scrutiny as FUD."
+    },
+    {
+      "name": "Buzzword Thesaurus",
+      "flavor": "Turns 'we have no product' into 'pre-revenue synergistic ecosystem play.' 700 pages, zero meaning.",
+      "red_flag": "If you can't explain what a project actually does in one plain sentence after reading its materials, that's not your failure — it's the design."
+    },
+    {
+      "name": "Stock-Photo Dream Team",
+      "flavor": "Meet your CTO: 'Businessman smiling at laptop, image #4402.' He is also the CTO of nine other projects.",
+      "red_flag": "Reverse-image-search team photos and verify profiles on LinkedIn. Fake or unverifiable team identities mean nobody is accountable when funds vanish."
+    },
+    {
+      "name": "Airdrop Cannon",
+      "flavor": "Fires free tokens into 50,000 random wallets so the holder count looks like adoption.",
+      "red_flag": "A big holder count can be manufactured with dust airdrops. Check whether holders actually bought in, and how concentrated the top wallets are."
+    },
+    {
+      "name": "Doubler Giveaway Scampaign",
+      "flavor": "'Send 1 coin, receive 2 back!' A money-printing machine, in the sense that it prints your money for someone else.",
+      "red_flag": "No legitimate person, project, or exchange ever asks you to send crypto in order to receive more back. That's not an investment — that's the entire scam."
+    },
+    {
+      "name": "Rented Lambo Photoshoot",
+      "flavor": "Four hours with a lambo outside a mansion (also rented). Caption: 'hard work pays off.'",
+      "red_flag": "Displays of wealth are marketing, not proof of returns. Scammers rent success to sell you a dream; verifiable results don't need a photoshoot."
+    },
+    {
+      "name": "Liquidity Lock Theater",
+      "flavor": "Announce 'LIQUIDITY LOCKED' in size-72 font. The lock expires in two weeks. The font doesn't mention that.",
+      "red_flag": "Check the lock yourself: how much of the liquidity, locked with which service, until what date. A short or partial lock lets the team drain the pool once attention fades."
+    },
+    {
+      "name": "Ecosystem Pie Chart",
+      "flavor": "40% of supply goes to 'Ecosystem Development.' The ecosystem is the dev. The development is a jet ski.",
+      "red_flag": "Read token allocation charts closely. Vague categories like 'ecosystem' or 'treasury' fully controlled by the team are dev pockets with extra steps."
+    },
+    {
+      "name": "Copy-Paste Contract",
+      "flavor": "Fork a real project's code, find-and-replace the name, ship it. Innovation takes eleven minutes.",
+      "red_flag": "Copied code and whitepapers are everywhere in scams. Search whitepaper passages verbatim and compare contracts to known forks — original work is a basic sign of a real team."
+    },
+    {
+      "name": "Trending Hashtag Bribe",
+      "flavor": "Buy your way onto the trending page. Nothing says organic grassroots movement like an invoice.",
+      "red_flag": "Trending topics and 'top gainer' lists can be bought or gamed. Popularity metrics are marketing surfaces, not evidence of legitimacy."
+    },
+    {
+      "name": "FUD Vaporizer Bot",
+      "flavor": "Auto-deletes any message containing a question mark. Chat morale: mandatory.",
+      "red_flag": "If every critical post about a project mysteriously vanishes, moderation is being used as damage control. Favor communities that tolerate open debate."
+    },
+    {
+      "name": "Fake Volume Fountain",
+      "flavor": "A gentle, decorative fountain of self-dealing that keeps the ticker flickering around the clock.",
+      "red_flag": "Wash-traded tokens often show round-number trades at perfectly regular intervals and huge volume with no price movement. Real markets are messier than that."
+    },
+    {
+      "name": "Whitelist FOMO Machine",
+      "flavor": "Only 500 presale spots! (Capacity: unlimited.) Every single applicant is spot #499.",
+      "red_flag": "Exclusive presales and whitelists create false scarcity so you commit before thinking. Scarcity claims you cannot independently verify are theater."
+    },
+    {
+      "name": "Announcement of Announcements",
+      "flavor": "Tweet 'HUGE news dropping this week 👀' on a loop. The news is the tweet.",
+      "red_flag": "Hype cycles built on teasers instead of shipped work pump price without substance. Count actual deliverables, not announcements about announcements."
+    },
+    {
+      "name": "Wallet Shell Game",
+      "flavor": "Split the dev stash across 60 fresh wallets. Ta-da: 'no wallet holds more than 2%.'",
+      "red_flag": "Top-holder lists can be gamed by splitting funds across wallets. Be suspicious when many top holders are brand new and were all funded from the same source."
+    },
+    {
+      "name": "Vague Celebrity Whisper",
+      "flavor": "'A VERY famous person is quietly accumulating.' Legally: silence. Vibes-wise: deafening.",
+      "red_flag": "Unverifiable celebrity association is free hype with built-in deniability. If a claim can't be checked, treat it as false — real backing gets confirmed on the record."
+    },
+    {
+      "name": "The Rebrand Button",
+      "flavor": "When the heat rises: new name, new logo, same contract, same you. 'We have always been PhoenixCoin.'",
+      "red_flag": "Serial rebranders leave a trail of dead projects behind them. Search the team, the contract address, and the domain history before buying anything 'brand new.'"
+    }
+  ],
+  "codex": [
+    {
+      "title": "Anonymous Teams",
+      "explainer": "When founders hide their identities, there is no one to hold accountable if funds disappear. Anonymity alone doesn't prove a scam, but combined with control over your money, it means your only protection is their goodwill."
+    },
+    {
+      "title": "Unlocked Liquidity",
+      "explainer": "A token's tradability depends on its liquidity pool, and if the team controls that pool they can withdraw it at any moment — the classic rug pull. Verify liquidity is locked with a reputable service, for a long duration, and covering most of the pool."
+    },
+    {
+      "title": "Fake Audits",
+      "explainer": "Scammers put 'audited' badges on websites or cite firms that don't exist. Find the actual report on the audit firm's own site, and check whether flagged issues were fixed — an audit with unresolved critical findings is not a safety stamp."
+    },
+    {
+      "title": "Honeypot Contracts",
+      "explainer": "Some token contracts are written so you can buy but never sell, or selling carries a near-total tax. Free honeypot-checker tools simulate a sell before you buy — use one, and confirm that ordinary wallets have successfully sold."
+    },
+    {
+      "title": "Wash Trading",
+      "explainer": "Trading volume can be faked by one party trading with itself to simulate demand. Never trust volume figures alone; look at unique active wallets and whether price behavior matches the supposed interest."
+    },
+    {
+      "title": "Paid Influencer Promotions",
+      "explainer": "Promoters are often paid in the very tokens they later dump on the audience they attracted. Treat any influencer crypto pick as a paid advertisement unless proven otherwise — undisclosed promotion is itself a legal red flag."
+    },
+    {
+      "title": "Dev Wallet Concentration",
+      "explainer": "If a few wallets hold a large share of the supply, they can crash the price with a single sale. Check top-holder distribution on a block explorer, and remember that a stash split across many fresh wallets funded from one source is still one owner."
+    },
+    {
+      "title": "Artificial Urgency",
+      "explainer": "Countdowns, last-chance presales, and limited whitelist spots are pressure tactics designed to prevent research. A legitimate opportunity survives a night's sleep; a scam depends on you acting before thinking."
+    },
+    {
+      "title": "Unrealistic Yields",
+      "explainer": "Guaranteed or four-digit APYs must come from somewhere, and when the source isn't explained it is usually new depositors' money — a Ponzi structure that collapses when inflows slow. If you can't identify the real revenue source, you are the revenue source."
+    },
+    {
+      "title": "Copied Whitepapers and Code",
+      "explainer": "Many scam projects plagiarize documents and fork existing code with only a name change. Paste whitepaper passages into a search engine — original projects produce original work."
+    },
+    {
+      "title": "Giveaway and Doubler Scams",
+      "explainer": "No legitimate person, exchange, or project asks you to send crypto in order to receive more back. Every 'send 1, get 2' offer — including from hacked celebrity accounts — is simple theft with a countdown timer."
+    },
+    {
+      "title": "Bot-Driven Hype",
+      "explainer": "Armies of new accounts posting identical praise manufacture the appearance of a movement. Check account ages and follower quality, and notice whether anyone in the 'community' talks like a person with a specific opinion."
+    },
+    {
+      "title": "Fake Partnerships",
+      "explainer": "Scam projects routinely announce partnerships the supposed partner has never heard of. Real collaborations are confirmed by both sides — check the other company's official channels before believing it."
+    },
+    {
+      "title": "Pump and Dump Groups",
+      "explainer": "Coordinated groups buy a thinly traded token, hype it publicly, then sell into the buyers they recruited. If you learned about a coin from a sudden wave of coordinated hype, the profitable exit was planned before you arrived."
+    },
+    {
+      "title": "The Rug Pull",
+      "explainer": "In a rug pull, insiders drain the liquidity pool or dump their holdings, leaving the token worthless and unsellable. The best defenses are boring: locked liquidity, identified teams, real audits, distributed supply — and never investing money you can't afford to lose."
+    }
+  ]
+}
